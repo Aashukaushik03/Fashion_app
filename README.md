@@ -1,16 +1,37 @@
-# exp3
-
 A new Flutter project.
 
-## Getting Started
+A Flutter-based e-commerce mobile application where users can explore fashion products, select sizes, manage a shopping cart, and place orders using different payment options.
+The project integrates Firebase Authentication, Provider state management, and a modern UI inspired by Material Design.
+Features
 
-This project is a starting point for a Flutter application.
+ **User Authentication (Firebase)**
+Login and Register securely using Firebase Auth.
 
-A few resources to get you started if this is your first Flutter project:
+Automatically redirect to Home Screen after login.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+**Product Catalog**
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Browse fashion products like shirts, jeans, and sneakers.
+
+Dynamic product cards with images and prices.
+
+**Cart Management**
+
+Add, remove, and update product quantities.
+
+View total cart amount in real time using Provider.
+
+**Product Details Bottom Sheet**
+
+Choose size (S, M, L, XL).
+
+Select quantity before adding to cart.
+
+**Payment Options (Mock UI)**
+
+Choose from Razorpay, UPI, Credit/Debit Card, or Cash on Delivery (no real payment integration).
+**Beautiful UI**
+
+Responsive layout with Flutter widgets and Material Design.
+
+Custom colors and clean typography.
